@@ -1,0 +1,6 @@
+research-ledger anchor
+repo: historee_codebooks
+branch: main
+commit: e2c7596c840c7976a2adcc1bc927f9dd4ad4cab8
+recorded_utc: 2026-12-09T09:22:11Z
+previous: 8df831820f037eb22e1ace2f8203dc334b3924672acb31489383914571006efd
