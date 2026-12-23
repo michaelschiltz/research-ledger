@@ -1,0 +1,6 @@
+research-ledger anchor
+repo: myfoamrepo
+branch: master
+commit: 18d846b5d589c4fb0ce55056763475cca9dea555
+recorded_utc: 2026-12-23T06:44:50Z
+previous: 574262a39f721e4f798ff60539835d5a7c5a91a002875ddd392a7f796b318e67
