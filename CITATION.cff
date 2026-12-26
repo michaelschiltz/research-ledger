@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "research-ledger — timestamped record of the commit history of HistorEE_codebooks and myfoamrepo"
+title: "research-ledger — timestamped record of the commit history of HistorEE_codebooks and HistorEE_vault"
 message: "If you rely on this ledger, please cite it using these metadata."
 type: dataset
 authors:

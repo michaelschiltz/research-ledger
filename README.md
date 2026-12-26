@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24275780.svg)](https://doi.org/10.5281/zenodo.24275780)
 
-A public, timestamped record of the commit history of two public research repositories at github.com/michaelschiltz: the coding datasets of the HistorEE project (`historee_codebooks`) and the author's working notes (`myfoamrepo`). GitHub shows their history, but a commit's date is set by the author's own machine, and pushed history can be rewritten. This ledger fixes each pushed commit to a Bitcoin-attested time, independently of GitHub and of the author. Anyone can therefore check the order of the work, for instance that expectations were committed before the coding that tests them, and that the history has not been rewritten since.
+A public, timestamped record of the commit history of two public research repositories at github.com/michaelschiltz: the coding datasets of the HistorEE project (`historee_codebooks`) and the author's working notes (`historee_vault`; labelled `myfoamrepo` in entries made before the repository was renamed on 27 December 2026). GitHub shows their history, but a commit's date is set by the author's own machine, and pushed history can be rewritten. This ledger fixes each pushed commit to a Bitcoin-attested time, independently of GitHub and of the author. Anyone can therefore check the order of the work, for instance that expectations were committed before the coding that tests them, and that the history has not been rewritten since.
 
 Maintainer: Michael Schiltz (Hokkaido University).
 
