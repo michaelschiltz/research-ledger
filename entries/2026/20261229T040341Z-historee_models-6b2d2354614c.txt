@@ -1,0 +1,6 @@
+research-ledger anchor
+repo: historee_models
+branch: main
+commit: 6b2d2354614c340352523ef1f8880911fa788c80
+recorded_utc: 2026-12-29T04:03:41Z
+previous: 2e4eb7ffe68b6b9b1818ee101cdff7f2911f1a0aedef9a6f5b7ab67136da475a
