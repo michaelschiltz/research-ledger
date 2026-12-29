@@ -1,0 +1,6 @@
+research-ledger anchor
+repo: historee_vault
+branch: master
+commit: 0b7c8e4e8b9752292e16955e36fbbf4b2f85ddeb
+recorded_utc: 2026-12-29T09:41:32Z
+previous: 0c03d5b488ba233c35130c8d2b0652cfd4f14b6589b7dee2f535e93fdc2fbfb2
