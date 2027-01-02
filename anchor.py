@@ -46,6 +46,7 @@ FIELDS = ["recorded_utc", "repo", "branch", "commit", "entry"]
 REPOS = [  # label, path: the defaults for a bare `python3 anchor.py`
     ("historee_codebooks", "~/GitHub/HistorEE_codebooks"),
     ("historee_vault", "~/GitHub/HistorEE_vault"),
+    ("historee_models", "~/GitHub/HistorEE_models"),
 ]
 
 CALENDARS = [
