@@ -383,3 +383,4 @@ recorded_utc,repo,branch,commit,entry
 2026-12-31T07:30:49Z,historee_vault,master,ba217c88cc59d8d35475bf7bf853bb30d1e9c6fc,entries/2026/20261231T073049Z-historee_vault-ba217c88cc59.txt
 2026-12-31T07:34:35Z,historee_models,main,73a5047a6fc20012f188329cc7b0b18651586969,entries/2026/20261231T073435Z-historee_models-73a5047a6fc2.txt
 2027-01-02T11:56:57Z,historee_models,main,d57f96d78e584fd73d49b788461742634fab4589,entries/2027/20270102T115657Z-historee_models-d57f96d78e58.txt
+2027-01-02T12:00:00Z,historee_codebooks,main,81e4ea7df10e6f9492fce141fb6d96937fe709d1,entries/2027/20270102T120000Z-historee_codebooks-81e4ea7df10e.txt
