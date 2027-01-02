@@ -2,13 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24275780.svg)](https://doi.org/10.5281/zenodo.24275780)
 
-A public, timestamped record of the commit history of two public research repositories at github.com/michaelschiltz: the coding datasets of the HistorEE project (`historee_codebooks`) and the author's working notes (`historee_vault`; labelled `myfoamrepo` in entries made before the repository was renamed on 27 December 2026). GitHub shows their history, but a commit's date is set by the author's own machine, and pushed history can be rewritten. This ledger fixes each pushed commit to a Bitcoin-attested time, independently of GitHub and of the author. Anyone can therefore check the order of the work, for instance that expectations were committed before the coding that tests them, and that the history has not been rewritten since.
+A public, timestamped record of the commit history of three public research repositories at github.com/michaelschiltz: the coding datasets of the HistorEE project (`historee_codebooks`), the author's working notes (`historee_vault`; labelled `myfoamrepo` in entries made before the repository was renamed on 27 December 2026) and, since 12 December 2026, the project's simulation models with their predictions (`historee_models`). GitHub shows their history, but a commit's date is set by the author's own machine, and pushed history can be rewritten. This ledger fixes each pushed commit to a Bitcoin-attested time, independently of GitHub and of the author. Anyone can therefore check the order of the work, for instance that expectations were committed before the coding that tests them, or predictions before the model was run, and that the history has not been rewritten since.
 
 Maintainer: Michael Schiltz (Hokkaido University).
 
 ## What is recorded
 
-Each time either repository is pushed, `anchor.py` writes one entry for each pushed branch head under `entries/`, and one row for it in `ledger.csv`:
+Each time one of them is pushed, `anchor.py` writes one entry for each pushed branch head under `entries/`, and one row for it in `ledger.csv`:
 
 ```
 research-ledger anchor
